@@ -1,2 +1,2 @@
-# memories
+# Memoroids
 Its a photobooth website.
